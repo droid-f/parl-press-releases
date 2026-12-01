@@ -72774,5 +72774,17 @@
     "published_at": "2026-11-27T15:00:00Z",
     "updated_at": "2026-11-27T15:00:27Z",
     "downloaded_at": "2026-11-29T21:02:32Z"
+  },
+  {
+    "page_name": "mm-apk-s-2026-12-01",
+    "languages": [
+      "de",
+      "fr",
+      "it",
+      "en"
+    ],
+    "published_at": "2026-12-01T11:25:00Z",
+    "updated_at": "2026-12-01T11:24:09Z",
+    "downloaded_at": "2026-12-01T20:35:35Z"
   }
 ]
