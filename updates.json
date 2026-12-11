@@ -72507,7 +72507,7 @@
     ],
     "published_at": "2026-11-10T15:15:00Z",
     "updated_at": "2026-11-10T15:15:15Z",
-    "downloaded_at": "2026-11-18T20:47:38Z"
+    "downloaded_at": "2026-12-11T20:36:26Z"
   },
   {
     "page_name": "mm-int-2026-11-11",
@@ -72808,5 +72808,16 @@
     "published_at": "2026-12-08T09:15:00Z",
     "updated_at": "2026-12-08T09:38:07Z",
     "downloaded_at": "2026-12-09T20:35:51Z"
+  },
+  {
+    "page_name": "mm-fk-n-2026-12-10",
+    "languages": [
+      "de",
+      "fr",
+      "it"
+    ],
+    "published_at": "2026-12-10T17:35:00Z",
+    "updated_at": "2026-12-10T17:36:21Z",
+    "downloaded_at": "2026-12-11T20:36:28Z"
   }
 ]
